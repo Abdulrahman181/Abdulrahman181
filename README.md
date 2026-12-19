@@ -47,6 +47,21 @@ I work across the AI/ML lifecycle, from **data preparation and model development
 
 A selection of applied AI projects covering machine learning, computer vision, Generative AI, agentic workflows, retrieval systems, and data-intensive AI applications.
 
+## Repository Map
+
+| Area | Repository |
+|---|---|
+| Machine Learning | [machine-learning](https://github.com/Abdulrahman181/machine-learning) |
+| Deep Learning | [deep-learning](https://github.com/Abdulrahman181/deep-learning) |
+| Computer Vision | [computer-vision](https://github.com/Abdulrahman181/computer-vision) |
+| NLP | [natural-language-processing](https://github.com/Abdulrahman181/natural-language-processing) |
+| Generative AI | [generative-ai](https://github.com/Abdulrahman181/generative-ai) |
+| Agentic AI | [agentic-ai](https://github.com/Abdulrahman181/agentic-ai) |
+| MLOps | [mlops](https://github.com/Abdulrahman181/mlops) |
+| Software Engineering | [software-engineering](https://github.com/Abdulrahman181/software-engineering) |
+| Big Data | [big-data](https://github.com/Abdulrahman181/big-data) |
+| Other Projects | [other-projects](https://github.com/Abdulrahman181/other-projects) |
+
 ### Napta Agricultural AI Platform
 
 A collaborative graduation project applying **computer vision and retrieval-augmented AI** to practical agricultural problems.
